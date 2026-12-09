@@ -1,0 +1,8 @@
+# Dane i maski (nie oddajemy ich ani nie commitujemy)
+PBC_dataset_normal_DIB/
+maski/
+
+# Pliki systemowe i IDE
+.DS_Store
+.idea/
+.ipynb_checkpoints/
