@@ -1,0 +1,4 @@
+# label:color_rgb:parts:actions
+background:0,0,0::
+jadra:59,170,188::
+komorka:104,87,106::
